@@ -1,5 +1,5 @@
-# MeuBlogTech1
-
+# MeuBlogTech
+(README de exemplo, usando IA)
 
 📚 Sobre o Projeto
 
